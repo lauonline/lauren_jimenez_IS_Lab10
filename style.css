@@ -1,0 +1,98 @@
+body 
+{
+
+    font-family: Didot, serif;
+    background: linear-gradient(to bottom, #E0F7FA, #d6eaf8); 
+    color: #455A64;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh; 
+}
+
+.container 
+{
+
+    max-width: 700px;
+    margin: 40px auto; 
+    background-color: #ffffff;
+    padding: 50px;
+    border-radius: 30px; 
+    box-shadow: 0 10px 30px rgba(176, 196, 222, 0.5); 
+    border: 1px solid #ffffff;
+}
+
+
+
+.profile-pic 
+{
+    width: 200px; 
+    height: 200px; 
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px auto; 
+    
+    border-radius: 50%; 
+    border: 5px solid #E0F7FA; 
+
+
+}
+
+h1 
+{
+ font-family: Snell Roundhand, cursive;
+text-align: center;
+ font-weight: bold; 
+
+ color: #2c3e50; 
+    font-weight: 300; 
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+}
+
+h2 
+{
+    color: #78909c;
+    border-bottom: 2px solid #E0F7FA;
+    padding-bottom: 10px;
+    margin-top: 30px;
+    font-size: 1.3em;
+}
+
+p 
+{
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+table 
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #fafafa;
+    border-radius: 10px; 
+    overflow: hidden;
+}
+
+th, td 
+{
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eceff1;
+
+}
+
+th 
+{
+    background-color: #b0bec5;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9em;
+
+}
+
+tr:nth-child(even) 
+{
+    background-color: #f1f8e9; 
+}
